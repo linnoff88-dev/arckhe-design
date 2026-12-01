@@ -5,25 +5,25 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ARCKHÉ Design — design kit for the ARCKHÉ ecosystem</title>
 <meta name="description" content="ARCKHÉ visual rules in one place: colors, fonts, writing, video camera, the 5-frame review and what was already rejected.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-/guia/">
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-/guia/en/">
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-/guia/es/">
-<meta name="theme-color" content="#0c0c10">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-arckhe-design/arckhe-/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-arckhe-design/arckhe-/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-arckhe-design/arckhe-/guia/es/">
+<meta name="theme-color" content="#0a0a14">
 <meta property="og:title" content="ARCKHÉ Design — design kit for the ARCKHÉ ecosystem">
-<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-/guia/assets/og.jpg">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-arckhe-design/arckhe-/guia/assets/og.jpg">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22%3E%F0%9F%8E%A8%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#FACC15; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#a16207; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -54,7 +54,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(226,162,59,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:760px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -88,7 +88,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -104,7 +104,7 @@
   .phase .d span{color:var(--mut);font-size:.92rem}
   footer{padding:46px 0;text-align:center;color:var(--mut);font-size:.9rem}
   .pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3em .8em;font-size:.78rem;color:var(--mut);margin:0 4px}
-  .skip{position:absolute;left:-9999px;top:8px;background:var(--amb);color:#1a1206;padding:8px 14px;border-radius:8px;z-index:100}
+  .skip{position:absolute;left:-9999px;top:8px;background:var(--amb);color:#0a0a14;padding:8px 14px;border-radius:8px;z-index:100}
   .skip:focus{left:8px}
   img{height:auto}
 </style>
@@ -146,7 +146,7 @@
         <a class="btn ghost" href="https://github.com/linnoff88-dev/ARCKHÉ-design" target="_blank" rel="noopener">View on GitHub</a>
       </div>
     </div>
-    <figure><img src="../assets/banner-en.jpg" width="1400" height="788" alt="ARCKHÉ Design kit banner: the brand rules in one place"></figure>
+    <figure><img src="../assets/../capa/capa.png" width="1400" height="788" alt="ARCKHÉ Design kit banner: the brand rules in one place"></figure>
   </div>
 </header>
 
@@ -159,7 +159,7 @@
   <span class="chip">What it is</span>
   <h2>A "design-os" adapted to ARCKHÉ</h2>
   <p class="sub">The method comes from the Claude Design Blueprint: a design folder the agent reads before every project. Here it is filled with rules that were already scattered across skills, lessons and notes.</p>
-  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/banner-grade-en.jpg" width="1400" height="788" alt="The six blocks of the kit: DESIGN.md, page checklist, writing that does not sound like AI, camera with numbers, 5-frame review and what was already rejected" loading="lazy" style="width:100%;height:auto;display:block"></figure>
+  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/../capa/capa.png" width="1400" height="788" alt="The six blocks of the kit: DESIGN.md, page checklist, writing that does not sound like AI, camera with numbers, 5-frame review and what was already rejected" loading="lazy" style="width:100%;height:auto;display:block"></figure>
   <div class="grid g3">
     <div class="card"><h3>🎨 One brand, several lines</h3><p>DESIGN.md has a common core and one section per type of piece: dark amber guide, course v2, v5 and v6, banner, thumb and video. Each color has its source noted.</p></div>
     <div class="card"><h3>🎬 Video with a score</h3><p>Standards for 16:9 and 9:16, camera words with numbers, and a 5-frame review (0, 25, 50, 75 and 100%) with a score from 0 to 10 for visual, pace and brand.</p></div>
@@ -260,7 +260,7 @@ FAIL  16  every img has width and height
   <span class="chip">Decisions</span>
   <h2>What the owner chose</h2>
   <p class="sub">Reviewed one by one between Oct 10 and 12, 2026. Pages and videos already published stay as they were; the old value of each item is in HISTORICO.md.</p>
-  <div class="tblw"><table class="tbl"><thead><tr><th>Topic</th><th>Decision</th></tr></thead><tbody><tr><td>Brand color</td><td>Yellow <code>#FACC15</code> on pages, courses and video (previously amber <code>#E2A23B</code> in the guide)</td></tr><tr><td>Dark background</td><td>Black <code>#0c0c10</code> on every new page</td></tr><tr><td>Light background</td><td>Yellow only as a fill: button, highlighter and box; text stays dark and links are <code>#854d0e</code></td></tr><tr><td>Headings</td><td>Sora; body text in Inter</td></tr><tr><td>Emoji</td><td>Only as a small icon in the guide and the v2 course; none in the v5 and v6 courses</td></tr><tr><td>Icons</td><td>Thin line stroke, Lucide style</td></tr><tr><td>Banner</td><td>Restrained lettering, warm scene; blue only in the opus style, on request</td></tr><tr><td>Thumbnail</td><td>Condensed type allowed; not in the banner</td></tr><tr><td>Reels and shorts</td><td>Image change every 1.5–3 s and Nei's voice by default</td></tr><tr><td>Zoom</td><td>Up to 1.25× on images with text; up to 1.4× on photos in reels</td></tr><tr><td>Video presets</td><td>All five stay available; the rules born from rejections apply to every one</td></tr></tbody></table></div>
+  <div class="tblw"><table class="tbl"><thead><tr><th>Topic</th><th>Decision</th></tr></thead><tbody><tr><td>Brand color</td><td>Yellow <code>#6C67BD</code> on pages, courses and video (previously amber <code>#6C67BD</code> in the guide)</td></tr><tr><td>Dark background</td><td>Black <code>#0a0a14</code> on every new page</td></tr><tr><td>Light background</td><td>Yellow only as a fill: button, highlighter and box; text stays dark and links are <code>#6C67BD</code></td></tr><tr><td>Headings</td><td>Sora; body text in Inter</td></tr><tr><td>Emoji</td><td>Only as a small icon in the guide and the v2 course; none in the v5 and v6 courses</td></tr><tr><td>Icons</td><td>Thin line stroke, Lucide style</td></tr><tr><td>Banner</td><td>Restrained lettering, warm scene; blue only in the opus style, on request</td></tr><tr><td>Thumbnail</td><td>Condensed type allowed; not in the banner</td></tr><tr><td>Reels and shorts</td><td>Image change every 1.5–3 s and Nei's voice by default</td></tr><tr><td>Zoom</td><td>Up to 1.25× on images with text; up to 1.4× on photos in reels</td></tr><tr><td>Video presets</td><td>All five stay available; the rules born from rejections apply to every one</td></tr></tbody></table></div>
 </div></section>
 
 <section id="roadmap"><div class="wrap">

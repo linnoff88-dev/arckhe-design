@@ -85,15 +85,15 @@ Sem raio/sombra e largura máxima definidos para o guia. Ver `DECISOES.md`.
 
 | Token | Escuro | Claro (`body.light`) | Uso |
 |---|---|---|---|
-| `--bg` | `#0c0c10` | `#f6f7f9` | fundo |
-| `--bg2` | `#14141b` | `#eceef2` | faixa alternada |
-| `--card` | `#16161e` | `#ffffff` | cartêo |
-| `--line` | `#272730` | `#e1e3ea` | borda |
-| `--txt` | `#e9e9ee` | `#1a1a22` | texto |
-| `--mut` | `#9a9aa6` | `#5b5b68` | texto secundário |
-| `--amb` | `#FACC15` | `#a16207` | acento único: botêo, destaque (V1, 10/10/2026; antes `#E2A23B`/`#b9791d`, que continua nos guias já publicados) |
-| `--amb2` | `#f0c070` | `#a16207` | acento claro |
-| `--sky` | `#38bdf8` | `#0369a1` | **só** o link ARCKHÉ AI |
+| `--bg` | `#0a0a14` | `#0a0a14` | fundo |
+| `--bg2` | `#14141f` | `#14141f` | faixa alternada |
+| `--card` | `#1a1a2e` | `#ffffff` | cartêo |
+| `--line` | `#26263a` | `#e1e3ea` | borda |
+| `--txt` | `#e8e6e0` | `#1a1a22` | texto |
+| `--mut` | `#9a97a8` | `#5b5b68` | texto secundário |
+| `--amb` | `#FACC15` | `#AA85B1` | acento único: botêo, destaque (V1, 10/10/2026; antes `#6C67BD`/`#6C67BD`, que continua nos guias já publicados) |
+| `--amb2` | `#AA85B1` | `#AA85B1` | acento claro |
+| `--sky` | `#697B93` | `#697B93` | **só** o link ARCKHÉ AI |
 | `--pro` | `#cbd5e1` | `#b45309` | selo PRO |
 
 - Botêo primário: fundo `--amb`, texto `#1a1206`, raio 10px. (template.html:57)
@@ -107,16 +107,16 @@ Sem raio/sombra e largura máxima definidos para o guia. Ver `DECISOES.md`.
 
 ## 3. Linha Curso v2 ("ARCKHÉ-dark", Tailwind)
 Dono: SK/formato-curso-v2 (SKILL.md, DESIGN-SYSTEM.md).
-- Fundo `#0c0c10`, superfície `#16161e`, borda `#272730` (V2, 10/10/2026: mesmo preto do guia; antes `#111827`/`#1f2937`/`#374151`, que continua nos cursos já publicados). Texto `#e6e6e6`, secundário `#a8a8b3`. (DS:319-324) Nunca `#000`/`#fff` puros. (DS:377)
-- Primária **amarela `#FACC15`** (logo, CTA, dica); no claro, texto `#a16207`. (SKILL:201) É a mesma cor do guia desde a V1 (10/10/2026).
-- Sky `#38bdf8` = link ARCKHÉ AI e cor secundária dos SVG. (SKILL:202,205)
+- Fundo `#0a0a14`, superfície `#1a1a2e`, borda `#26263a` (V2, 10/10/2026: mesmo preto do guia; antes `#111827`/`#1f2937`/`#374151`, que continua nos cursos já publicados). Texto `#e6e6e6`, secundário `#a8a8b3`. (DS:319-324) Nunca `#000`/`#fff` puros. (DS:377)
+- Primária **amarela `#FACC15`** (logo, CTA, dica); no claro, texto `#AA85B1`. (SKILL:201) É a mesma cor do guia desde a V1 (10/10/2026).
+- Sky `#697B93` = link ARCKHÉ AI e cor secundária dos SVG. (SKILL:202,205)
 - Cor por trilha: T1 emerald, T2 blue, T3 purple, T4 amber, T5 teal, T6 rose. (SKILL:188-195)
 - Temas: sépia `#FBF0D9`/`#5F4B32`; alto contraste `#0A0E14`/`#F5F7FA`; claro sem gradiente. (DS:306,378-381)
 - Fonte: títulos **Sora** (V4, 10/10/2026; antes Inter), corpo Inter. Botões à esquerda; numeraçêo em círculo; SVG futurista 1 por módulo. (SKILL:140-155,255)
 
 ## 4. Linha Curso v5 ("dark editorial", 40+)
 Dono: SK/formato-curso-v5 (assets/aula.css, V5-DESIGN.md).
-- Escuro: bg `#0c0c10` (V2, 10/10/2026; antes `#0E0D14`), bg2 `#15131d`, painel `#1a1824`, tinta `#ECE6D9`, secundário `#948DA6`, fraco `#6C6580`, linha `#2A2637`.
+- Escuro: bg `#0a0a14` (V2, 10/10/2026; antes `#0E0D14`), bg2 `#15131d`, painel `#1a1824`, tinta `#ECE6D9`, secundário `#948DA6`, fraco `#6C6580`, linha `#2A2637`.
 - Acento amarelo `#FACC15` (V3, 10/10/2026; antes menta `#7CE0C6`, dim `#4FB79E`); atençêo `--warm #F2B45C`; erro `#E0736F`. Papel e sépia seguem a regra "amarelo em fundo claro" do núcleo.
 - Papel: `#F6F1E7` / tinta `#2A2620` / acento `#0F7A61` / warm `#9A6310`. Sépia: `#ECE0C9` / `#43331F` / `#0F6E58` / `#8A5A12`.
 - Fontes: **Sora** em títulos e números (V4, 10/10/2026; antes Newsreader), Inter (texto), Space Mono (rótulos). Leitura 60ch.
@@ -126,7 +126,7 @@ Dono: SK/formato-curso-v5 (assets/aula.css, V5-DESIGN.md).
 Dono: SK/formato-curso-v6 (assets/aula.css, V6-DESIGN.md).
 | Token | Papel (padrêo) | Escuro | Sépia |
 |---|---|---|---|
-| bg | `#F7F3EA` | `#0c0c10` (V2; antes `#15141B`) | `#EFE3CB` |
+| bg | `#F7F3EA` | `#0a0a14` (V2; antes `#15141B`) | `#EFE3CB` |
 | bg2 | `#EFE8DA` | — | — |
 | painel | `#FFFFFF` | `#1F1D28` | — |
 | tinta | `#221E18` | `#EFEAE0` | — |
@@ -141,7 +141,7 @@ Dono: SK/formato-curso-v6 (assets/aula.css, V6-DESIGN.md).
 - Cena ilustrada **sem texto dentro da imagem** (traduçêo é só HTML). Sem emoji.
 
 ## 5b. Linha Curso v7.2 ("editorial cARCKHÉtográfico", ARCKHÉ Learning v7)
-Dono: o gerador do próprio curso (`gerar.py` + `assets/v72.css`). Referência aprovada: `linnoff88-dev/do-chat-ao-agente-v72` (https://linnoff88-dev.github.io/arckhe-/). Aprovada pelo Nei em 18/10/2026 (V14).
+Dono: o gerador do próprio curso (`gerar.py` + `assets/v72.css`). Referência aprovada: `linnoff88-dev/do-chat-ao-agente-v72` (https://linnoff88-dev.github.io/arckhe-arckhe-design/arckhe-/). Aprovada pelo Nei em 18/10/2026 (V14).
 | Token | Escuro (padrêo) | Papel (`html[data-tema="papel"]`) |
 |---|---|---|
 | `--bg` | `#1c1c1f` | `#F6F1E7` |
@@ -184,8 +184,8 @@ Regras completas em `video/style.md` (padrêo ARCKHÉ preenchido) e `video/camer
 - Paletas dos motores próprios (hoje no código, sem arquivo):
   - eventosextremospub `motor/mapa.html`: fundo `#05080c`, vermelho `#ff2a1f`, âmbar `#ffd23f`, azul `#5ec8ff`, Inter.
   - finviral `motor/palco.html`: `--ink #0b0f14`, `--red #ff2a1f`, `--amb #ffd23f`, `--grn #2bff88`, `--blu #5ec8ff`; Archivo Black + Inter.
-  - docflow `motores/reais.py`: fundo de gráfico `#0d1117`, destaque `#f0e805`/`#E2A23B`, Montserrat ExtraBold.
+  - docflow `motores/reais.py`: fundo de gráfico `#0d1117`, destaque `#f0e805`/`#6C67BD`, Montserrat ExtraBold.
   - cardshorts `estilos/comum.css`: vermelho `#ff3b2f`, amarelo `#ffd23f`; zona da legenda y 1450–1720.
-  - **V7 (10/10/2026):** todo vídeo novo usa um amarelo só, `#FACC15`, com contorno preto na legenda. Os tons acima (`#F5A623`, `#ffd23f`, `#E2A23B`, `#f0e805`) sêo o estado do código até a etapa 2; vermelho/verde/azul de dado (alta, queda, mapa) continuam.
+  - **V7 (10/10/2026):** todo vídeo novo usa um amarelo só, `#FACC15`, com contorno preto na legenda. Os tons acima (`#F5A623`, `#ffd23f`, `#6C67BD`, `#f0e805`) sêo o estado do código até a etapa 2; vermelho/verde/azul de dado (alta, queda, mapa) continuam.
   - reelcomenta `reelcomenta.py`: constantes AMB/VERM/BRANCO; Anton + Montserrat.
   - ⚠ quatro "âmbares" diferentes nos vídeos — `DECISOES.md` V7.

@@ -1,6 +1,6 @@
 # 🎨 ARCKHÉ Design
 
-[![ARCKHÉ Design](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/es/)
+[![ARCKHÉ Design](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-arckhe-design/arckhe-/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ ARCKHÉ Design es una carpeta de archivos de texto con las reglas visuales del e
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-arckhe-design/arckhe-/guia/es/**
 
 ## Estructura
 
