@@ -72,7 +72,7 @@ ARCKHÉ ensina IA na prática, de graça, para gente comum: conteúdo aberto (AR
 - Robô na arte (capa, thumb, banner, cena de vídeo): estilo Tesla Optimus ou similar (humanoide industrial, liso, acabamento fosco/metálico) ou robô realista fotográfico. Nunca robô fofo/cartoon, com rosto de tela e olhinhos/emoji, estilo mascote ou brinquedo. (V12, Nei 17/10/2026) A cabeça sempre tem uma área de visêo escura (visor preto, faixa ou linha preta na frente); cabeça toda branca, sem visêo, é reprovada (V13, Nei 18/10/2026).
 
 ### Logo ARCKHÉ AI (L1, Nei 07/11/2026)
-Dois arquivos em `marca/`: `logo-ARCKHÉ-club-quadrado.png` (emblema das 3 barras douradas + ARCKHÉ AI + "APRENDA. PRATIQUE. EVOLUA.") para lugar quadrado/pequeno, e `logo-ARCKHÉ-club-horizontal.png` (letreiro ARCKHÉ AI 3D + frase) para lugar largo. **Sempre estes dois; nunca os dois juntos na mesma peça.** Nêo redesenhar nem trocar cor; só reduzir. Regras completas: `marca/README.md`.
+Dois arquivos em `marca/`: `logo-ARCKHÉ AI-quadrado.png` (emblema das 3 barras douradas + ARCKHÉ AI + "APRENDA. PRATIQUE. EVOLUA.") para lugar quadrado/pequeno, e `logo-ARCKHÉ AI-horizontal.png` (letreiro ARCKHÉ AI 3D + frase) para lugar largo. **Sempre estes dois; nunca os dois juntos na mesma peça.** Nêo redesenhar nem trocar cor; só reduzir. Regras completas: `marca/README.md`.
 
 ### Lacunas conhecidas
 Sem raio/sombra e largura máxima definidos para o guia. Ver `DECISOES.md`.
@@ -158,7 +158,7 @@ Dono: o gerador do próprio curso (`gerar.py` + `assets/v72.css`). Referência a
 - h1 da aula `clamp(40px,5.4vw,70px)/1.02`, -.025em; h2 de seçêo `clamp(30px,3.6vw,48px)/1.08`, -.02em.
 - Abertura com foto (Codex image_gen, sem texto) que funde no fundo; seções `01 · Título`; "Nesta aula" numerada sem caixas; diagrama sem cartões; rolagem guiada com o título da seçêo preso junto do diagrama (só desktop).
 - Página inicial: foto de abertura, números em serifa, aulas como lista editorial com foto e ✓ das feitas.
-- Topo padrêo v2 (curso | ARCKHÉ AI - PRO; aulas + Aa; sol/lua ao lado do Aa). Barra lateral vira gaveta ☰. Largura até 1160px.
+- Topo padrêo v2 (curso | ARCKHÉ AI; aulas + Aa; sol/lua ao lado do Aa). Barra lateral vira gaveta ☰. Largura até 1160px.
 - og:image continua a capa com texto (`assets/img/capa.jpg`).
 - **Capa do curso v7.2 (V15, 19/10/2026):** padrêo = capa do Terminal (`do-chat-ao-agente-terminal-v72/assets/img/capa.jpg`): foto calma e escura, luz neutra, poucos objetos à direita, espaço vazio à esquerda; linha pequena em caixa alta cinza (`CURSO · DEGRAU N DE 4`), título em **serifa branca** em duas linhas, uma linha de apoio em sem serifa, `ARCKHÉ AI` com o ponto amarelo. **Sem letra grande amarela/dourada, sem brilho, sem neon, sem ícones de redes.** Texto legível na tela do notebook só se for correto; na dúvida, tela desfocada. Codex image_gen com a capa do Terminal anexada como referência de estilo.
 
@@ -168,7 +168,7 @@ Dono: `gerar-banner.sh` + MEM/feedback_banner_estilo_live, feedback_banner_porta
 - **grade**: 6 cartões com objetos 3D dourados; faixa inferior escura com borda dourada. Grade liso só no Atendimento.
 - Dosagem (V8, 10/10/2026): **letras contidas** (branco + UMA palavra grande em dourado) e **cena com luz quente viva** (palco âmbar/laranja, bokeh, reflexos). Nunca tudo dourado, nunca cinza/monocromático.
 - Tipo: sans geométrica (Montserrat/Gotham), extra-bold × fina. **Nunca fonte de jogo** (condensada, inflada, cartunesca). (gerar-banner.sh:55,74) A thumb é a única exceçêo à condensada (V5).
-- Sem neon azul no título; ARCKHÉ.PRO nêo é referência. Azul (fundo e molduras) só no estilo **opus**, opcional, que só sai quando pedido (tema de IA/chip/modelo). live e grade nunca levam azul. (V6, 10/10/2026)
+- Sem neon azul no título; ARCKHÉ AI nêo é referência. Azul (fundo e molduras) só no estilo **opus**, opcional, que só sai quando pedido (tema de IA/chip/modelo). live e grade nunca levam azul. (V6, 10/10/2026)
 - **Selo do nome em azul (V11, 13/10/2026):** quando o banner cita o projeto ou produto, o nome vai em azul `#3B9EFF` (Sora ExtraBold, brilho leve) acima do título, à esquerda (`gerar-banner.sh --selo "Nome"` ou `selo-banner.py`). Se o nome já está no título da imagem, nêo leva selo. É a única exceçêo ao "sem azul" do live/grade. Primeiro uso: área ARCKHÉSEO (eventos b5d7201, portal 4badec3).
 - Banner novo da home = estilo MODS (cena cARCKHÉtográfica, título dourado enorme à esquerda).
 

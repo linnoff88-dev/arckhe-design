@@ -58,7 +58,7 @@ Origem: Lessons de `~/projetos/wifi/CLAUDE.md`, memórias `feedback_*` e anális
 - 08/10 — Thumb com flux + texto Pillow por cima: reprovada. Codex com o gancho desenhado; estilo variado.
 - 06/10 — Banner da home: estilo MODS (cena cARCKHÉtográfica); grade liso só no Atendimento.
 - set/26 — Fonte "de jogo" (condensada, inflada, cartunesca, dourado+ciano) no banner.
-- set/26 — Neon azul no título do banner; ARCKHÉ.PRO nêo é referência.
+- set/26 — Neon azul no título do banner; ARCKHÉ AI nêo é referência.
 - set/26 — Texto da IA na arte com erro ("entomo", "specifiication", "ARCKHÉfds"): conferir antes de publicar.
 
 ## Página, guia, curso

@@ -4,8 +4,8 @@ Dois arquivos. **Sempre estes dois; nunca os dois juntos na mesma peça.** Use u
 
 | Arquivo | Quando usar |
 |---|---|
-| `logo-ARCKHÉ-club-quadrado.png` (1024×1024) · `logo-ARCKHÉ-club-quadrado-512.png` | lugar quadrado ou pequeno: ícone, avatar de perfil, cadastro em diretório (campo "logo/ícone"), favicon reduzido, canto de vídeo |
-| `logo-ARCKHÉ-club-horizontal.png` (2172×724) · `logo-ARCKHÉ-club-horizontal-1200.png` (1200×400) | lugar largo: topo de página, cabeçalho de e-mail, banner, campo "logo completo" ou "logo com nome" |
+| `logo-ARCKHÉ AI-quadrado.png` (1024×1024) · `logo-ARCKHÉ AI-quadrado-512.png` | lugar quadrado ou pequeno: ícone, avatar de perfil, cadastro em diretório (campo "logo/ícone"), favicon reduzido, canto de vídeo |
+| `logo-ARCKHÉ AI-horizontal.png` (2172×724) · `logo-ARCKHÉ AI-horizontal-1200.png` (1200×400) | lugar largo: topo de página, cabeçalho de e-mail, banner, campo "logo completo" ou "logo com nome" |
 
 ## Regras
 
@@ -19,4 +19,4 @@ Dois arquivos. **Sempre estes dois; nunca os dois juntos na mesma peça.** Use u
 ## Cópias
 
 - Kit de design (onde as skills leem): `~/projetos/ARCKHÉ-design/marca/` (decisêo L1 no `DECISOES.md`, seçêo "Logo" no `DESIGN.md`).
-- Uso atual: ficha do ARCKHÉ AI no kit `lance-sua-startup` (`marca/ARCKHÉ-club/logo-512.png` e `logo-horizontal.png`).
+- Uso atual: ficha do ARCKHÉ AI no kit `lance-sua-startup` (`marca/ARCKHÉ AI/logo-512.png` e `logo-horizontal.png`).
