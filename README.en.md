@@ -54,4 +54,4 @@ And in the agent: *"Read ~/projetos/ARCKHÉ-design/CLAUDE.md and follow the read
 Method and base files from the **Claude Design Blueprint** (shared for free use). Checklist and AI-signs list from **Power Design** and **SlopMonster** (ItsssssJack, MIT). DESIGN.md format from Google Labs. Plain writing inspired by ASD-STE100.
 
 ---
-Made by [ARCKHÉ AI](https://ARCKHÉ AI)
+Made by [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/)

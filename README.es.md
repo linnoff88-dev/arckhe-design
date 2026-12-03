@@ -54,4 +54,4 @@ Y en el agente: *"Lee ~/projetos/ARCKHÉ-design/CLAUDE.md y sigue el orden de le
 Método y archivos base del **Claude Design Blueprint** (compartido para uso libre). Checklist y lista de señales de IA de **Power Design** y **SlopMonster** (ItsssssJack, MIT). Formato DESIGN.md de Google Labs. Texto simple inspirado en ASD-STE100.
 
 ---
-Hecho por [ARCKHÉ AI](https://ARCKHÉ AI)
+Hecho por [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/)
