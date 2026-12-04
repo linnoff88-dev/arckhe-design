@@ -1,77 +1,77 @@
 # correcoes.md — o que o Nei já reprovou
 
-Uma regra por linha, com data. Lido antes de toda peça. Quando o Nei corrigir algo visual, acrescente aqui (mais recente no topo de cada seçêo).
+Uma regra por linha, com data. Lido antes de toda peça. Quando o Nei corrigir algo visual, acrescente aqui (mais recente no topo de cada seção).
 Origem: Lessons de `~/projetos/wifi/CLAUDE.md`, memórias `feedback_*` e análises de erro, consolidadas em 10/10/2026.
 
 ## Vídeo — abertura
-- 18/11 — Crítico dos vídeos: reprovava demais depois da 3ª rodada, com a nota parada e oscilando ±1, e travava canal técnico com público de quem só usa ChatGPT. Nei aprovou teto de 3 rodadas, aprovaçêo que fica, referência como sugestêo e público por canal (D29).
-- 17/11 — r7ex "Enxame de agentes pode quebrar sua empresa" (lives4): fala calma de notícia ("Você pensou em montar um enxame? A Anthropic mediu…"), capa de prédio devorado por robôs em meia tela, público de nicho. Nei: "a ideia da imagem dos enxames nêo ficou boa, deveria ocupar toda a tela e eu como PiP… a linguagem é muito calma, sem pressêo… eu diria assim: esqueça os enxames, bem grande"; e "nenhum vídeo tem que sair calmo". Gancho de imagem (leigo em 1 s) + de narraçêo (afirma com pressêo, posiçêo do Nei em 1ª pessoa); D25.
-- 17/11 — Imersêo "Do Chat ao Agente" (r7ex lives3 + virais lives1/lives8, 16/11): capas de anúncio calmo (mêo apertando botêo, esteira de documentos com check verde, "COLOQUE A IA PARA TRABALHAR") e a do r7ex posta fora do `r7ex.py imagens`: "a imagem inicial chocante nêo está feita com o codex". Capa do quadro 0 = cena chocante do Codex (perda/quebra/depois), com prova; D24.
-- 17/11 — explicavideo "O fim da universidade chegou?" v2 (lives1): abertura em escada aprovada, mas o corpo respondeu com prova oral, "mude o problema" e portfólio, métodos de antes da IA. Nei: "o que falou no vídeo é o óbvio, mas nêo tem a ver com a tecnologia e sim voltando atrás, como era feito antes, prova oral". O crítico deu 8 porque `paga` só conferia se o fecho responde ao título. Resposta = o que a novidade permite pela primeira vez (v3: tutor por aluno, avaliar o uso da IA, caso por aluno, ritmo próprio, currículo vivo, o que fica humano + quem paga a conta); pergunta `entrega` no crítico (`regras/chamada.md` D23 item 4).
-- 17/11 — explicavideo "O fim da universidade chegou?" (lives11, 16/11): abertura falada = sumário de 6 assuntos em ~20 s ("seu filho", "a IA entrega relatórios", "o diploma precisa provar", "o MIT quer mudar", "a China cancelou milhares", "no fim você vai ver…"), número diluído (12.200 → "milhares"), manchete em pergunta sem informaçêo atrás; o resto do vídeo passou. Nei: "a introduçêo de fala ficou ruim, o resto ficou bom… a chamada nêo é impactante". O crítico deu 9/10 porque a sessêo trocou a persona e mandou "preservar a pergunta de capa". Abertura = escada (pergunta → "agora o MIT também…" → "a China já…" com número → promessa em você), resposta ao título no fecho, crítico intocável (D23, `regras/chamada.md`).
-- 12/11 — manchete "IA COM PROVA" / "NUNCA MAIS DIZ PRONTO SEM PROVA": "a sua manchete nêo é clara, as pessoas nêo entendem; manchete tem que ser objetiva mas clara… uma informaçêo clara e entendida e aí vamos atrás de detalhes". Manchete = informaçêo inteira, quem + o quê (chamada.md).
-- 12/11 — explicavideo escrita-e-engenharia (lives3): abriu com "Imagina…" e "Neste vídeo…", listou 8 técnicas com rótulos de engenharia ("um dono para cada coisa", "número sensível com nome"), nunca disse o nome do método ("prompt com prova"), título "8 frases que…" e CTA "Comenta PROVA". Nei: "nêo consegue mostrar importância, fala em linguagem técnica, mais para máquina do que para pessoas… nêo adianta estar claro e correto se nêo chama atençêo, nêo mexe na dor ou desejo". Regra D20 / `regras/chamada.md`.
-- 28/10 — rtexjp roxo/lilás: "roxo nêo é profissional" (Nei, 28/10/2026: "eu nêo quero ele roxo, quero ele uma cor profissional"). rtexjp passa a azul-marinho + azul-aço, amarelo `#FACC15` como única cor quente (D19).
-- 28/10 — r7ex rápido demais (202–222 palavras/min, sem silêncio) e com o cartêo do comentário sumindo em 0,8–1,6 s, cortando na última palavra: fala a 160–190 palavras/min com pausa antes da máxima e cartêo segurado 9 s com o gesto de comentar (D18).
+- 18/11 — Crítico dos vídeos: reprovava demais depois da 3ª rodada, com a nota parada e oscilando ±1, e travava canal técnico com público de quem só usa ChatGPT. Nei aprovou teto de 3 rodadas, aprovação que fica, referência como sugestão e público por canal (D29).
+- 17/11 — r7ex "Enxame de agentes pode quebrar sua empresa" (lives4): fala calma de notícia ("Você pensou em montar um enxame? A Anthropic mediu…"), capa de prédio devorado por robôs em meia tela, público de nicho. Nei: "a ideia da imagem dos enxames não ficou boa, deveria ocupar toda a tela e eu como PiP… a linguagem é muito calma, sem pressão… eu diria assim: esqueça os enxames, bem grande"; e "nenhum vídeo tem que sair calmo". Gancho de imagem (leigo em 1 s) + de narração (afirma com pressão, posição do Nei em 1ª pessoa); D25.
+- 17/11 — Imersão "Do Chat ao Agente" (r7ex lives3 + virais lives1/lives8, 16/11): capas de anúncio calmo (mão apertando botão, esteira de documentos com check verde, "COLOQUE A IA PARA TRABALHAR") e a do r7ex posta fora do `r7ex.py imagens`: "a imagem inicial chocante não está feita com o codex". Capa do quadro 0 = cena chocante do Codex (perda/quebra/depois), com prova; D24.
+- 17/11 — explicavideo "O fim da universidade chegou?" v2 (lives1): abertura em escada aprovada, mas o corpo respondeu com prova oral, "mude o problema" e portfólio, métodos de antes da IA. Nei: "o que falou no vídeo é o óbvio, mas não tem a ver com a tecnologia e sim voltando atrás, como era feito antes, prova oral". O crítico deu 8 porque `paga` só conferia se o fecho responde ao título. Resposta = o que a novidade permite pela primeira vez (v3: tutor por aluno, avaliar o uso da IA, caso por aluno, ritmo próprio, currículo vivo, o que fica humano + quem paga a conta); pergunta `entrega` no crítico (`regras/chamada.md` D23 item 4).
+- 17/11 — explicavideo "O fim da universidade chegou?" (lives11, 16/11): abertura falada = sumário de 6 assuntos em ~20 s ("seu filho", "a IA entrega relatórios", "o diploma precisa provar", "o MIT quer mudar", "a China cancelou milhares", "no fim você vai ver…"), número diluído (12.200 → "milhares"), manchete em pergunta sem informação atrás; o resto do vídeo passou. Nei: "a introdução de fala ficou ruim, o resto ficou bom… a chamada não é impactante". O crítico deu 9/10 porque a sessão trocou a persona e mandou "preservar a pergunta de capa". Abertura = escada (pergunta → "agora o MIT também…" → "a China já…" com número → promessa em você), resposta ao título no fecho, crítico intocável (D23, `regras/chamada.md`).
+- 12/11 — manchete "IA COM PROVA" / "NUNCA MAIS DIZ PRONTO SEM PROVA": "a sua manchete não é clara, as pessoas não entendem; manchete tem que ser objetiva mas clara… uma informação clara e entendida e aí vamos atrás de detalhes". Manchete = informação inteira, quem + o quê (chamada.md).
+- 12/11 — explicavideo escrita-e-engenharia (lives3): abriu com "Imagina…" e "Neste vídeo…", listou 8 técnicas com rótulos de engenharia ("um dono para cada coisa", "número sensível com nome"), nunca disse o nome do método ("prompt com prova"), título "8 frases que…" e CTA "Comenta PROVA". Nei: "não consegue mostrar importância, fala em linguagem técnica, mais para máquina do que para pessoas… não adianta estar claro e correto se não chama atenção, não mexe na dor ou desejo". Regra D20 / `regras/chamada.md`.
+- 28/10 — rtexjp roxo/lilás: "roxo não é profissional" (Nei, 28/10/2026: "eu não quero ele roxo, quero ele uma cor profissional"). rtexjp passa a azul-marinho + azul-aço, amarelo `#FACC15` como única cor quente (D19).
+- 28/10 — r7ex rápido demais (202–222 palavras/min, sem silêncio) e com o cartão do comentário sumindo em 0,8–1,6 s, cortando na última palavra: fala a 160–190 palavras/min com pausa antes da máxima e cartão segurado 9 s com o gesto de comentar (D18).
 - 22/10 — Reels 9:16 do r7exp com o avatar no meio da tela e o quadro 0 só com o diagrama pequeno (bancos, PHP): o quadro 0 tem que ter título + imagem de impacto, e o avatar fica no terço de baixo o reel inteiro, com os 2/3 de cima para imagens e animações (D17).
 - 21/10 — r7ex abrindo com o avatar só na caixinha do canto: o Nei quer o rosto em MEIA tela de baixo no começo (r7ex e r7exp), depois PiP conforme o plano (D16).
-- 21/10 — r7exp completo B: capa "O MUNDO VAI MUDAR. E VOCÊ VAI JUNTO. / SERÁ QUE VOCÊ TEM ESCOLHA?" (amarelo, Ana diante de onda de prédios e robôs): "a capa ficou fraca, nêo cria impacto" (a A, 5 rostos + 'UM DELES É A EXTINÇêO' em vermelho, passou). Capa = poucas palavras enormes + UM assunto grande com emoçêo + contraste alto; frase longa e cena cheia nêo param o dedo.
-- 20/10 — r7ex "Vamos sobreviver? Qual o caminho?": 5 cenários citados de passagem com uma imagem cada = "muito básico, nêo é com imagens que passamos conhecimento". Tema com opções → ensinar cada opçêo (o que é / como se vive / o que leva até lá) + o que fazer, com gráfico animado e personagem: r7exp (D13, proposta).
-- 18/10 — r7e com letra Anton + tarja sobre foto de banco de imagens e diagramas Pillow: "ficou padrêo". O padrêo viral é o do eventosextremospub (título dentro da arte, preto+amarelo, painéis, contador, karaokê); r7e passa a usar esse motor (D11).
-- 18/10 — r7e: capa com promessa ("SEU CONTEXTO NUM LUGAR SÓ", "SUA CHAVE ROUBADA NêO VIRA PREJUÍZO") + imagem desfocada atrás do avatar nêo para o dedo; 5 reels sem visualizaçêo no TikTok/Instagram. No r7e o quadro 0 é gatilho (medo/novidade/provocaçêo) com número e imagem nítida; nunca desarmar o medo na primeira frase (D9).
+- 21/10 — r7exp completo B: capa "O MUNDO VAI MUDAR. E VOCÊ VAI JUNTO. / SERÁ QUE VOCÊ TEM ESCOLHA?" (amarelo, Ana diante de onda de prédios e robôs): "a capa ficou fraca, não cria impacto" (a A, 5 rostos + 'UM DELES É A EXTINÇêO' em vermelho, passou). Capa = poucas palavras enormes + UM assunto grande com emoção + contraste alto; frase longa e cena cheia não param o dedo.
+- 20/10 — r7ex "Vamos sobreviver? Qual o caminho?": 5 cenários citados de passagem com uma imagem cada = "muito básico, não é com imagens que passamos conhecimento". Tema com opções → ensinar cada opção (o que é / como se vive / o que leva até lá) + o que fazer, com gráfico animado e personagem: r7exp (D13, proposta).
+- 18/10 — r7e com letra Anton + tarja sobre foto de banco de imagens e diagramas Pillow: "ficou padrão". O padrão viral é o do eventosextremospub (título dentro da arte, preto+amarelo, painéis, contador, karaokê); r7e passa a usar esse motor (D11).
+- 18/10 — r7e: capa com promessa ("SEU CONTEXTO NUM LUGAR SÓ", "SUA CHAVE ROUBADA NêO VIRA PREJUÍZO") + imagem desfocada atrás do avatar não para o dedo; 5 reels sem visualização no TikTok/Instagram. No r7e o quadro 0 é gatilho (medo/novidade/provocação) com número e imagem nítida; nunca desarmar o medo na primeira frase (D9).
 - 15/10 — Texto inicial (capa) ficou ~3 s e o Nei pediu mais segundos aberto (Itaipu 9:16): segurar ~5 s.
-- 09/10 — Capa (frame 0) = o GANHO da pessoa; abrir direto no flagrante foi reprovado (Execuçêo Longa).
+- 09/10 — Capa (frame 0) = o GANHO da pessoa; abrir direto no flagrante foi reprovado (Execução Longa).
 - 09/10 — Clima: quadro 0 com data dd/mm/aaaa + número viral com fonte.
 - 08/10 — Todo vídeo longo precisa de gancho; abrir com mapa e "Neste momento…" foi reprovado (docflow).
-- 08/10 — Frame 0 vazio na trilogia gestêo de agentes: cena 1 abre com shot `hook` em `@start`.
-- 08/10 — Gancho: texto dentro da imagem gerada, nêo sobreposto; abertura < 5s = uma imagem; a fala nomeia o sujeito.
+- 08/10 — Frame 0 vazio na trilogia gestão de agentes: cena 1 abre com shot `hook` em `@start`.
+- 08/10 — Gancho: texto dentro da imagem gerada, não sobreposto; abertura < 5s = uma imagem; a fala nomeia o sujeito.
 - 08/10 — Explicativo/refazvideo: capa de impacto + prévia + "no fim: …". Prévia = escada de uma linha só, nunca sumário dos blocos (D23, 17/11).
 
-## Vídeo — imagem, câmera, transiçêo
+## Vídeo — imagem, câmera, transição
 - 15/10 — Avatar em tela cheia reprovado em todos os formatos: no máximo meia tela; 9:16 = meio → PiP (D8).
-- 15/10 — Fotos repetidas reprovadas (Itaipu: mesma chuva 5×): uma imagem por momento e mapa real da regiêo (satélite) em vez de foto genérica.
+- 15/10 — Fotos repetidas reprovadas (Itaipu: mesma chuva 5×): uma imagem por momento e mapa real da região (satélite) em vez de foto genérica.
 - 09/10 — Zoom 1,4–1,9 cortando texto e troca de imagem com punch: reprovados. Dissolve, imagem inteira, zoom ≤ 1,25.
 - 09/10 — Tornado/ciclone em SVG de anéis ficou feio: imagem realista + sobreposições finas; troca de assunto = tela limpa + nome grande.
 - 28/09 — Cards de texto sem imagem nem prova real ("nem estagiária faria"). Pelo menos 1 em 3 visuais é prova real.
-- 28/09 — Ken Burns lento como único movimento de short: "sem atraçêo".
+- 28/09 — Ken Burns lento como único movimento de short: "sem atração".
 - 28/09 — Cena de IA impossível, telejornal ou entrevista simulada ("AO VIVO", logo de emissora).
 
 ## Vídeo — voz e texto
 - 15/10 — Efeitos sonoros no meio do vídeo reprovados: só voz + trilha baixa (D7).
 - 09/10 — Ano em algarismo: "2024" saiu "2004". Ano sempre por extenso e conferido por Whisper.
 - 08/10 — Chatterbox `nei` com exaggeration 0.85 / cfg 0.35 chiou o "s". Usar 0.6/0.6, `atempo` ≤ 1,15.
-- 29/09 — Voz `rachel` falando PT ("ARCKHÉ" → "enema"). Narraçêo ARCKHÉ = voz do Nei.
+- 29/09 — Voz `rachel` falando PT ("ARCKHÉ" → "enema"). Narração ARCKHÉ = voz do Nei.
 - 29/09 — Legenda de 7 palavras, letra solta no frame 0, render 25fps, áudio a −26 LUFS.
 - 08/10 — Vídeo refeito sem "Fonte: …" escrito.
 
 ## Short / reel
-- 20/10 — r7ex "8 modelos novos de IA": imagens de metáfora (chip, lâmpada, dragêo, tênis) sem o logo dos produtos, 2–3 nomes num painel pequeno embaixo, gancho genérico e vazamento dito com cautela = "fraco, nêo teve impacto, sem logo, sem texto em cada assunto". Produto citado = logo real + nome grande na tela dele (D13); lista sobe, embaixo só um título (D14); validar cada etapa por impacto (D15).
-- 07/10 — Short no YouTube nêo leva thumb.
+- 20/10 — r7ex "8 modelos novos de IA": imagens de metáfora (chip, lâmpada, dragão, tênis) sem o logo dos produtos, 2–3 nomes num painel pequeno embaixo, gancho genérico e vazamento dito com cautela = "fraco, não teve impacto, sem logo, sem texto em cada assunto". Produto citado = logo real + nome grande na tela dele (D13); lista sobe, embaixo só um título (D14); validar cada etapa por impacto (D15).
+- 07/10 — Short no YouTube não leva thumb.
 - 28/09 — Nove assuntos num short. Uma ideia por short.
 - 28/09 — Música de fundo em short didático.
 - 28/09 — "Viral" feito com `video-explicativo` 16:9 reembalado. Short = makeshorts/reel-edita-ARCKHÉ.
-- 28/09 — Lote/publicaçêo sem protótipo aprovado.
+- 28/09 — Lote/publicação sem protótipo aprovado.
 
 ## Banner, thumb, arte
-- 18/10 — Robô de cabeça toda branca, sem área de visêo (banners diga-o-que-importa): reprovado. A cabeça precisa de visor/faixa/linha preta na frente.
-- 17/10 — Robô cartoon/fofo (rosto de tela com olhos e sorriso, estilo mascote) na capa do post Execuçêo Longa (ARCKHÉ.DEV): reprovado. Robô = estilo Tesla Optimus ou similar, ou realista.
+- 18/10 — Robô de cabeça toda branca, sem área de visão (banners diga-o-que-importa): reprovado. A cabeça precisa de visor/faixa/linha preta na frente.
+- 17/10 — Robô cartoon/fofo (rosto de tela com olhos e sorriso, estilo mascote) na capa do post Execução Longa (ARCKHÉ.DEV): reprovado. Robô = estilo Tesla Optimus ou similar, ou realista.
 - 08/10 — Thumb com flux + texto Pillow por cima: reprovada. Codex com o gancho desenhado; estilo variado.
 - 06/10 — Banner da home: estilo MODS (cena cARCKHÉtográfica); grade liso só no Atendimento.
 - set/26 — Fonte "de jogo" (condensada, inflada, cartunesca, dourado+ciano) no banner.
-- set/26 — Neon azul no título do banner; ARCKHÉ AI nêo é referência.
+- set/26 — Neon azul no título do banner; ARCKHÉ AI não é referência.
 - set/26 — Texto da IA na arte com erro ("entomo", "specifiication", "ARCKHÉfds"): conferir antes de publicar.
 
 ## Página, guia, curso
-- 19/10 — Capa da formaçêo "Do chat ao agente" com título enorme dourado, escada neon e muitos objetos: "meio poluída… a letra grande amarela fica feio". Capa de curso v7.2 segue a do Terminal: foto calma, título em serifa branca (V15).
-- 18/10 — Curso v7: o visual v7.1 (Sora, `#FACC15`, conteúdo em cartões) foi trocado pelo editorial v7.2 (Fraunces, `#E9B949`, sem cartões), aprovado pelo Nei. Curso novo da linha v7 parte da v7.2, nêo da v7.1 (V14).
-- 10/10 — Quadros "Últimas Atualizações" do portal saturados (tudo quase branco + repo em MAIÚSCULAS negrito). Descriçêo cinza-claro `#aab4c3` peso 400; repo em amarelo `#FACC15`, minúsculo; selo com opacidade .75 (portal a2251a7).
+- 19/10 — Capa da formação "Do chat ao agente" com título enorme dourado, escada neon e muitos objetos: "meio poluída… a letra grande amarela fica feio". Capa de curso v7.2 segue a do Terminal: foto calma, título em serifa branca (V15).
+- 18/10 — Curso v7: o visual v7.1 (Sora, `#FACC15`, conteúdo em cartões) foi trocado pelo editorial v7.2 (Fraunces, `#E9B949`, sem cartões), aprovado pelo Nei. Curso novo da linha v7 parte da v7.2, não da v7.1 (V14).
+- 10/10 — Quadros "Últimas Atualizações" do portal saturados (tudo quase branco + repo em MAIÚSCULAS negrito). Descrição cinza-claro `#aab4c3` peso 400; repo em amarelo `#FACC15`, minúsculo; selo com opacidade .75 (portal a2251a7).
 - 08/10 — Landing v6 publicada com `[colchetes]` do modelo.
-- 05/10 — Guia ES com 5 imagens quebradas (caminho `assets/` nêo ajustado na traduçêo).
+- 05/10 — Guia ES com 5 imagens quebradas (caminho `assets/` não ajustado na tradução).
 - 01/10 — Global de 1 letra colidiu com script de CDN e a página parou.
 - 30/09 — Overflow medido em `file://` (falso). Medir por HTTP.
 - 29/09 — Vitrine pública com vídeo reprovado. Só o que o Nei aprovou.
 
 - 16/11/2026 — vídeo "o fim do software de escritório" (explicavideos, Codex): Nei reprovou zoom que entra e sai rápido na mesma imagem (tela tremida), texto empilhado sobre a foto e telas pretas com caixinhas. Ver D22.
-- 17/11/2026 — reel do enxame v2 (r7ex, lives4): sem fluência (avatar esticado + quadro congelado + fala telegráfica), explicaçêo abstrata em tela vazia, fecho com pergunta/ARCKHÉ AI/comentário juntos e print com a frase calma antiga. Regra: `regras/chamada.md` §2c (D26).
-- 17/11/2026 — guia de projeto (fora do volante → IA sem estrago): nome por metáfora e guia com zona técnica, "sem clareza"; agora o guia é só orientaçêo e convencimento e a parte técnica fica no README (D27).
+- 17/11/2026 — reel do enxame v2 (r7ex, lives4): sem fluência (avatar esticado + quadro congelado + fala telegráfica), explicação abstrata em tela vazia, fecho com pergunta/ARCKHÉ AI/comentário juntos e print com a frase calma antiga. Regra: `regras/chamada.md` §2c (D26).
+- 17/11/2026 — guia de projeto (fora do volante → IA sem estrago): nome por metáfora e guia com zona técnica, "sem clareza"; agora o guia é só orientação e convencimento e a parte técnica fica no README (D27).
 - 18/11/2026 — vídeo do Zelador: chamada só de dor ("falhou e ninguém viu"); o Nei queria o desejo de ter o agente ("o agente Zelador que te ajuda a melhorar teu sistema todo dia. Quero ele"). Regra: `regras/banco-chamadas.md` (D28).

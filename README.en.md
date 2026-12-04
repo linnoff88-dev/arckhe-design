@@ -1,6 +1,6 @@
 # 🎨 ARCKHÉ Design
 
-[![ARCKHÉ Design](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-arckhe-design/arckhe-/guia/en/)
+[![ARCKHÉ Design](https://linnoff88-dev.github.io/arckhe-design/guia/)](https://linnoff88-dev.github.io/arckhe-design/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ ARCKHÉ Design is a folder of text files with the visual rules of the ARCKHÉ ec
 
 ## 📖 User guide
 
-Full guide (landing + step by step): **https://linnoff88-dev.github.io/arckhe-arckhe-design/arckhe-/guia/en/**
+Full guide (landing + step by step): **https://linnoff88-dev.github.io/arckhe-design/guia/en/**
 
 ## Structure
 

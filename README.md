@@ -1,6 +1,6 @@
 # 🎨 ARCKHÉ AI Design
 
-[![ARCKHÉ AI Design](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-arckhe-design/arckhe-design/guia/)
+[![ARCKHÉ AI Design](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-design/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ O ARCKHÉ AI Design é uma pasta de arquivos de texto com as regras visuais do e
 
 ## 📖 Guia de uso
 
-Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-arckhe-design/arckhe-design/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-design/guia/**
 
 ## Estrutura
 
@@ -54,4 +54,4 @@ E no agente: *"Leia ~/projetos/arckhe-design/CLAUDE.md e siga a ordem de leitura
 Método e arquivos de base do **Claude Design Blueprint** (compartilhado para uso livre). Checklist e lista de sinais de IA do **Power Design** e do **SlopMonster** (ItsssssJack, MIT). Formato DESIGN.md do Google Labs. Texto simples inspirado no ASD-STE100.
 
 ---
-Feito por [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-inema-design/guia/index.html)
+Feito por [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-design/guia/index.html)
