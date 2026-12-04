@@ -56,7 +56,7 @@ Origem: Lessons de `~/projetos/wifi/CLAUDE.md`, memórias `feedback_*` e anális
 - 18/10 — Robô de cabeça toda branca, sem área de visão (banners diga-o-que-importa): reprovado. A cabeça precisa de visor/faixa/linha preta na frente.
 - 17/10 — Robô cartoon/fofo (rosto de tela com olhos e sorriso, estilo mascote) na capa do post Execução Longa (ARCKHÉ.DEV): reprovado. Robô = estilo Tesla Optimus ou similar, ou realista.
 - 08/10 — Thumb com flux + texto Pillow por cima: reprovada. Codex com o gancho desenhado; estilo variado.
-- 06/10 — Banner da home: estilo MODS (cena cARCKHÉtográfica); grade liso só no Atendimento.
+- 06/10 — Banner da home: estilo MODS (cena cinematográfica); grade liso só no Atendimento.
 - set/26 — Fonte "de jogo" (condensada, inflada, cartunesca, dourado+ciano) no banner.
 - set/26 — Neon azul no título do banner; ARCKHÉ AI não é referência.
 - set/26 — Texto da IA na arte com erro ("entomo", "specifiication", "ARCKHÉfds"): conferir antes de publicar.

@@ -140,7 +140,7 @@ Dono: SK/formato-curso-v6 (assets/aula.css, V6-DESIGN.md).
 - Coluna `.aula` 40rem; visual `.largo` até 54rem; gutter 16px; raio 14px; botão pílula ≥ 40px de altura.
 - Cena ilustrada **sem texto dentro da imagem** (tradução é só HTML). Sem emoji.
 
-## 5b. Linha Curso v7.2 ("editorial cARCKHÉtográfico", ARCKHÉ Learning v7)
+## 5b. Linha Curso v7.2 ("editorial cinematográfico", ARCKHÉ Learning v7)
 Dono: o gerador do próprio curso (`gerar.py` + `assets/v72.css`). Referência aprovada: `linnoff88-dev/do-chat-ao-agente-v72` (https://linnoff88-dev.github.io/arckhe-arckhe-design/arckhe-/). Aprovada pelo Nei em 18/10/2026 (V14).
 | Token | Escuro (padrão) | Papel (`html[data-tema="papel"]`) |
 |---|---|---|
@@ -170,7 +170,7 @@ Dono: `gerar-banner.sh` + MEM/feedback_banner_estilo_live, feedback_banner_porta
 - Tipo: sans geométrica (Montserrat/Gotham), extra-bold × fina. **Nunca fonte de jogo** (condensada, inflada, cartunesca). (gerar-banner.sh:55,74) A thumb é a única exceção à condensada (V5).
 - Sem neon azul no título; ARCKHÉ AI não é referência. Azul (fundo e molduras) só no estilo **opus**, opcional, que só sai quando pedido (tema de IA/chip/modelo). live e grade nunca levam azul. (V6, 10/10/2026)
 - **Selo do nome em azul (V11, 13/10/2026):** quando o banner cita o projeto ou produto, o nome vai em azul `#3B9EFF` (Sora ExtraBold, brilho leve) acima do título, à esquerda (`gerar-banner.sh --selo "Nome"` ou `selo-banner.py`). Se o nome já está no título da imagem, não leva selo. É a única exceção ao "sem azul" do live/grade. Primeiro uso: área ARCKHÉSEO (eventos b5d7201, portal 4badec3).
-- Banner novo da home = estilo MODS (cena cARCKHÉtográfica, título dourado enorme à esquerda).
+- Banner novo da home = estilo MODS (cena cinematográfica, título dourado enorme à esquerda).
 
 ## 7. Linha Thumb (YouTube longo; short NêO leva thumb)
 Dono: `~/projetos/output/thumbviral/` + MEM/feedback_thumb_viral_codex.
