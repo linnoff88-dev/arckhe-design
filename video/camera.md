@@ -1,9 +1,9 @@
 # Palavras de câmera (com número)
 
 Fonte: Claude Design Blueprint, hack 1 — "Camera words". Use estas palavras no roteiro/plano de cena SEMPRE com número. "Deixa bonito" não é direção.
-Os limites INEMA (coluna da direita) vêm do que o Nei aprovou/reprovou e valem acima da sugestão do Blueprint.
+Os limites ARCKHÉ AI (coluna da direita) vêm do que o Nei aprovou/reprovou e valem acima da sugestão do Blueprint.
 
-| Palavra | O que é | Como pedir | Limite INEMA |
+| Palavra | O que é | Como pedir | Limite ARCKHÉ AI |
 |---|---|---|---|
 | **Push in** (aproximar) | câmera chega perto | "push in 8% em 3s" | ilustração com texto: zoom final ≤ 1,25 (EXV2:120) |
 | **Pull back** (afastar) | câmera se afasta e mostra mais | "pull back de 1,2 para 1,0 em 4s" | — |

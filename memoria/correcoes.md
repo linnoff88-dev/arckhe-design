@@ -46,7 +46,7 @@ Origem: Lessons de `~/projetos/wifi/CLAUDE.md`, memórias `feedback_*` e anális
 - 15/10 — Efeitos sonoros no meio do vídeo reprovados: só voz + trilha baixa (D7).
 - 09/10 — Ano em algarismo: "2024" saiu "2004". Ano sempre por extenso e conferido por Whisper.
 - 08/10 — Chatterbox `nei` com exaggeration 0.85 / cfg 0.35 chiou o "s". Usar 0.6/0.6, `atempo` ≤ 1,15.
-- 29/09 — Voz `rachel` falando PT ("inema" → "enema"). Narração INEMA = voz do Nei.
+- 29/09 — Voz `rachel` falando PT ("arckhe" → "enema"). Narração ARCKHÉ AI = voz do Nei.
 - 29/09 — Legenda de 7 palavras, letra solta no frame 0, render 25fps, áudio a −26 LUFS.
 - 08/10 — Vídeo refeito sem "Fonte: …" escrito.
 
@@ -56,17 +56,17 @@ Origem: Lessons de `~/projetos/wifi/CLAUDE.md`, memórias `feedback_*` e anális
 - 07/10 — Short no YouTube não leva thumb.
 - 28/09 — Nove assuntos num short. Uma ideia por short.
 - 28/09 — Música de fundo em short didático.
-- 28/09 — "Viral" feito com `video-explicativo` 16:9 reembalado. Short = makeshorts/reel-edita-inema.
+- 28/09 — "Viral" feito com `video-explicativo` 16:9 reembalado. Short = makeshorts/reel-edita-arckhe.
 - 28/09 — Lote/publicação sem protótipo aprovado.
 
 ## Banner, thumb, arte
 - 02/12 — guia saia-do-chat, `escada.jpg` (9:16 do lote de Shorts reaproveitada no guia): cinco PLACAS grandes de néon com ícone + título + subtítulo por cima de uma escada com gente. Nei: "os al1... al5 ficam poluídos, não combinam com a imagem". Rótulo de degrau = linha fina de néon gravada no próprio degrau (sem placa, caixa, moldura nem ícone), 2–4 palavras; cada degrau com a sua cena; formato do lugar onde entra (guia = 16:9) e uma imagem por idioma. Script: `saia-do-chat/scripts/gera-escada.sh`.
 - 18/10 — Robô de cabeça toda branca, sem área de visão (banners diga-o-que-importa): reprovado. A cabeça precisa de visor/faixa/linha preta na frente.
-- 17/10 — Robô cartoon/fofo (rosto de tela com olhos e sorriso, estilo mascote) na capa do post Execução Longa (INEMA.DEV): reprovado. Robô = estilo Tesla Optimus ou similar, ou realista.
+- 17/10 — Robô cartoon/fofo (rosto de tela com olhos e sorriso, estilo mascote) na capa do post Execução Longa (ARCKHÉ AI.DEV): reprovado. Robô = estilo Tesla Optimus ou similar, ou realista.
 - 08/10 — Thumb com flux + texto Pillow por cima: reprovada. Codex com o gancho desenhado; estilo variado.
 - 06/10 — Banner da home: estilo MODS (cena cinematográfica); grade liso só no Atendimento.
 - set/26 — Fonte "de jogo" (condensada, inflada, cartunesca, dourado+ciano) no banner.
-- set/26 — Neon azul no título do banner; INEMA.PRO não é referência.
+- set/26 — Neon azul no título do banner; ARCKHÉ AI.PRO não é referência.
 - set/26 — Texto da IA na arte com erro ("entomo", "specifiication", "inemafds"): conferir antes de publicar.
 
 ## Página, guia, curso
@@ -83,14 +83,14 @@ Origem: Lessons de `~/projetos/wifi/CLAUDE.md`, memórias `feedback_*` e anális
 - 29/09 — Vitrine pública com vídeo reprovado. Só o que o Nei aprovou.
 
 - 16/11/2026 — vídeo "o fim do software de escritório" (explicavideos, Codex): Nei reprovou zoom que entra e sai rápido na mesma imagem (tela tremida), texto empilhado sobre a foto e telas pretas com caixinhas. Ver D22.
-- 17/11/2026 — reel do enxame v2 (r7ex, lives4): sem fluência (avatar esticado + quadro congelado + fala telegráfica), explicação abstrata em tela vazia, fecho com pergunta/inema.club/comentário juntos e print com a frase calma antiga. Regra: `regras/chamada.md` §2c (D26).
+- 17/11/2026 — reel do enxame v2 (r7ex, lives4): sem fluência (avatar esticado + quadro congelado + fala telegráfica), explicação abstrata em tela vazia, fecho com pergunta/arckhe/comentário juntos e print com a frase calma antiga. Regra: `regras/chamada.md` §2c (D26).
 - 17/11/2026 — guia de projeto (fora do volante → IA sem estrago): nome por metáfora e guia com zona técnica, "sem clareza"; agora o guia é só orientação e convencimento e a parte técnica fica no README (D27).
 - 18/11/2026 — vídeo do Zelador: chamada só de dor ("falhou e ninguém viu"); o Nei queria o desejo de ter o agente ("o agente Zelador que te ajuda a melhorar teu sistema todo dia. Quero ele"). Regra: `regras/banco-chamadas.md` (D28).
 - 27/11/2026 — chamada em geral (D20): abria pela dor descrita para público que já vive o assunto; o Nei: "não é a dor que move, e sim o desejo, a provocação, a perda… para de perder tokens". Regra: `regras/chamada.md` §2f (D32).
-- 28/11/2026 — 3 exemplos da página inema.club/parceiros com hero só de texto: "pq vc nao propos capa com designs incriveis". Página/landing nova abre com capa de impacto (arte do Codex, cena 3D h14 ou peça de motion do inema-motion-lab), partindo de `fonte/blueprint` (h01, h13, h14) e do site-inspirado; nunca só tokens + texto.
-- 30/11/2026 — Miniaturas das trilhas do inema.club (Aprender IA) feitas com a moldura do capa-inema (split INEMA.CLUB + título): "TA ERRADO o estilo… vc tirou isso do passado". Imagem nova de curso/trilha/guia = banner `live` dos guias (gerar-banner.sh, ex.: magi2/guia/assets/banner.jpg) ou o `grade` — **V19: vale só para o banner de capa; em grade, imagem sem texto**; capa-inema só para a capa oficial do catálogo. Topo de página INEMA = INEMA.CLUB azul-céu - PRO + menu + PT EN ES.
-- 30/11/2026 — Imagens geradas em tom retrô (cena inteira âmbar/sépia, abajur, escuras e iguais) nas miniaturas do inema.club: "não imagens impactantes como publicidade… regra ultrapassada". Regra nova V18 em DESIGN.md §1 (publicidade de impacto, amarelo só acento).
+- 28/11/2026 — 3 exemplos da página arckhe/parceiros com hero só de texto: "pq vc nao propos capa com designs incriveis". Página/landing nova abre com capa de impacto (arte do Codex, cena 3D h14 ou peça de motion do arckhe-motion-lab), partindo de `fonte/blueprint` (h01, h13, h14) e do site-inspirado; nunca só tokens + texto.
+- 30/11/2026 — Miniaturas das trilhas do arckhe (Aprender IA) feitas com a moldura do capa-arckhe (split ARCKHÉ AI + título): "TA ERRADO o estilo… vc tirou isso do passado". Imagem nova de curso/trilha/guia = banner `live` dos guias (gerar-banner.sh, ex.: magi2/guia/assets/banner.jpg) ou o `grade` — **V19: vale só para o banner de capa; em grade, imagem sem texto**; capa-arckhe só para a capa oficial do catálogo. Topo de página ARCKHÉ AI = ARCKHÉ AI azul-céu - PRO + menu + PT EN ES.
+- 30/11/2026 — Imagens geradas em tom retrô (cena inteira âmbar/sépia, abajur, escuras e iguais) nas miniaturas do arckhe: "não imagens impactantes como publicidade… regra ultrapassada". Regra nova V18 em DESIGN.md §1 (publicidade de impacto, amarelo só acento).
 - 30/11/2026 — Aprender IA/Trilha v3 (foto em todo cartão, 4 linguagens de imagem, página com 25 telas no celular): "não gostei"; Fable nota 4. Regra V19 em DESIGN.md §1 (uma imagem por dobra, série, cor por tema, retrato sem moldura, amarelo só em botão).
 - 01/12/2026 — Manchetes "NÃO TROQUE NO ESCURO — SEU AGENTE AVISA?" (vigia-saraev, msg 1744), "PEGUE A NOTA REPETIDA" (msg 1742) e "RACHADURA NA COMPUTAÇÃO QUÂNTICA" (rtex): "isso não vende para ninguém… teria que ser A IA ENGANA ou ASTRA NÃO TE AVISA"; "a manchete não pode sumir rápido". Regra D33.
-- 07/12/2026 — Shorts Tesla 2027 (l3 robô, l4 Terafab, l7 carro) fechando com "Grátis no inema ponto club." logo depois do produto: "parece q o chip é gratuito" (v3 msg 2581; "vi q fez o mesmo do robo"). E o ângulo Terafab: "não tem nada de novo… isso já falam muito tempo". Regra em regras/chamada.md §4: "grátis" diz o que é grátis e nunca encosta em produto de terceiro. Notícia: o gancho tem que ser o que é NOVO no evento, não o que já circula há meses.
+- 07/12/2026 — Shorts Tesla 2027 (l3 robô, l4 Terafab, l7 carro) fechando com "Grátis no arckhe ponto club." logo depois do produto: "parece q o chip é gratuito" (v3 msg 2581; "vi q fez o mesmo do robo"). E o ângulo Terafab: "não tem nada de novo… isso já falam muito tempo". Regra em regras/chamada.md §4: "grátis" diz o que é grátis e nunca encosta em produto de terceiro. Notícia: o gancho tem que ser o que é NOVO no evento, não o que já circula há meses.
 - 12/12/2026 — curta "Eddie Devagar" (revista-em-movimento): a voz diz "inclina o chapéu" e o gesto não aparece; quem cai no duelo aparece rindo ("não é assim que a pessoa fica depois de cair em um duelo"). Regra: gesto, expressão, pessoa e objeto citados na fala têm de estar no quadro. Exemplo de projeto começa por história do dia a dia, sem depender de virada.

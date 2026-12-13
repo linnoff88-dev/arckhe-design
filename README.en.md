@@ -1,16 +1,16 @@
-# 🎨 INEMA Design
+# 🎨 ARCKHÉ AI Design
 
-[![INEMA Design](guia/assets/banner-en.jpg)](https://inematds.github.io/inema-design/guia/en/)
+[![ARCKHÉ AI Design](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-inema-design/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 ## What it is
 
-INEMA Design is a folder of text files with the visual rules of the INEMA ecosystem: colors, fonts, writing style, video camera and the list of what Nei has already rejected. It is for anyone who builds pages, guides, courses, banners, explicavideos, shorts and reels with agents like Claude Code and Codex. The agent reads the folder before it starts, and the piece follows the brand standard without repeating old mistakes. To use it, copy the folder and ask the agent to read its CLAUDE.md first.
+ARCKHÉ AI Design is a folder of text files with the visual rules of the ARCKHÉ AI ecosystem: colors, fonts, writing style, video camera and the list of what Nei has already rejected. It is for anyone who builds pages, guides, courses, banners, explicavideos, shorts and reels with agents like Claude Code and Codex. The agent reads the folder before it starts, and the piece follows the brand standard without repeating old mistakes. To use it, copy the folder and ask the agent to read its CLAUDE.md first.
 
 ## 📖 User guide
 
-Full guide (landing + step by step): **https://inematds.github.io/inema-design/guia/en/**
+Full guide (landing + step by step): **https://linnoff88-dev.github.io/arckhe-inema-design/guia/en/**
 
 ## Structure
 
@@ -21,12 +21,12 @@ inema-design/
   DECISOES.md               conflicts between sources and gaps — the owner chooses
   MAPA-PROJETOS.md          where each resource fits in each project
   regras/
-    pagina-20.md            20 points before publishing a page + INEMA points
+    pagina-20.md            20 points before publishing a page + ARCKHÉ AI points
     texto.md                writing that sounds human (PT)
     bar.md                  template "what the reference does well" + critic loop
   video/
-    style.md                INEMA standard 16:9 and 9:16 + template to extract from a reference
-    camera.md               camera words with numbers and INEMA limits
+    style.md                ARCKHÉ AI standard 16:9 and 9:16 + template to extract from a reference
+    camera.md               camera words with numbers and ARCKHÉ AI limits
     revisao-5-quadros.md    frames at 0/25/50/75/100% scored from 0 to 10
   memoria/correcoes.md      everything already rejected, one line per rule
   checks/preship.py         static check for HTML
@@ -37,11 +37,11 @@ inema-design/
 ## Quick start
 
 ```bash
-git clone https://github.com/inematds/inema-design ~/projetos/inema-design
-python3 ~/projetos/inema-design/checks/preship.py guia/index.html
+git clone https://github.com/linnoff88-dev/arckhe-inema-design ~/projetos/inema-design
+python3 ~/projetos/arckhe-inema-design/checks/preship.py guia/index.html
 ```
 
-And in the agent: *"Read ~/projetos/inema-design/CLAUDE.md and follow the reading order before making the piece."*
+And in the agent: *"Read ~/projetos/arckhe-inema-design/CLAUDE.md and follow the reading order before making the piece."*
 
 ## Stages
 
@@ -54,4 +54,4 @@ And in the agent: *"Read ~/projetos/inema-design/CLAUDE.md and follow the readin
 Method and base files from the **Claude Design Blueprint** (shared for free use). Checklist and AI-signs list from **Power Design** and **SlopMonster** (ItsssssJack, MIT). DESIGN.md format from Google Labs. Plain writing inspired by ASD-STE100.
 
 ---
-Made by [INEMA.CLUB](https://inema.club)
+Made by [ARCKHÉ AI](https://arckhe)

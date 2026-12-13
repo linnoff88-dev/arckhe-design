@@ -1,16 +1,16 @@
-# 🎨 INEMA Design
+# 🎨 ARCKHÉ AI Design
 
-[![INEMA Design](guia/assets/banner-es.jpg)](https://inematds.github.io/inema-design/guia/es/)
+[![ARCKHÉ AI Design](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-inema-design/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 ## Qué es
 
-INEMA Design es una carpeta de archivos de texto con las reglas visuales del ecosistema INEMA: colores, fuentes, forma de escribir, cámara de video y la lista de lo que Nei ya rechazó. Sirve a quien crea páginas, guías, cursos, banners, explicavideos, shorts y reels con agentes como Claude Code y Codex. El agente lee la carpeta antes de empezar y la pieza sale con el estándar de la marca, sin repetir errores antiguos. Para usarla, basta copiar la carpeta y pedirle al agente que lea primero su CLAUDE.md.
+ARCKHÉ AI Design es una carpeta de archivos de texto con las reglas visuales del ecosistema ARCKHÉ AI: colores, fuentes, forma de escribir, cámara de video y la lista de lo que Nei ya rechazó. Sirve a quien crea páginas, guías, cursos, banners, explicavideos, shorts y reels con agentes como Claude Code y Codex. El agente lee la carpeta antes de empezar y la pieza sale con el estándar de la marca, sin repetir errores antiguos. Para usarla, basta copiar la carpeta y pedirle al agente que lea primero su CLAUDE.md.
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://inematds.github.io/inema-design/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-inema-design/guia/es/**
 
 ## Estructura
 
@@ -21,12 +21,12 @@ inema-design/
   DECISOES.md               conflictos entre fuentes y vacíos — el dueño elige
   MAPA-PROJETOS.md          dónde entra cada recurso en cada proyecto
   regras/
-    pagina-20.md            20 puntos antes de publicar una página + puntos INEMA
+    pagina-20.md            20 puntos antes de publicar una página + puntos ARCKHÉ AI
     texto.md                texto con voz de persona (PT)
     bar.md                  modelo "lo que la referencia hace bien" + ciclo de críticos
   video/
-    style.md                estándar INEMA 16:9 y 9:16 + modelo para extraer de una referencia
-    camera.md               palabras de cámara con número y límites INEMA
+    style.md                estándar ARCKHÉ AI 16:9 y 9:16 + modelo para extraer de una referencia
+    camera.md               palabras de cámara con número y límites ARCKHÉ AI
     revisao-5-quadros.md    cuadros 0/25/50/75/100% con nota de 0 a 10
   memoria/correcoes.md      todo lo que ya fue rechazado, una línea por regla
   checks/preship.py         revisión estática de HTML
@@ -37,11 +37,11 @@ inema-design/
 ## Uso rápido
 
 ```bash
-git clone https://github.com/inematds/inema-design ~/projetos/inema-design
-python3 ~/projetos/inema-design/checks/preship.py guia/index.html
+git clone https://github.com/linnoff88-dev/arckhe-inema-design ~/projetos/inema-design
+python3 ~/projetos/arckhe-inema-design/checks/preship.py guia/index.html
 ```
 
-Y en el agente: *"Lee ~/projetos/inema-design/CLAUDE.md y sigue el orden de lectura antes de crear la pieza."*
+Y en el agente: *"Lee ~/projetos/arckhe-inema-design/CLAUDE.md y sigue el orden de lectura antes de crear la pieza."*
 
 ## Etapas
 
@@ -54,4 +54,4 @@ Y en el agente: *"Lee ~/projetos/inema-design/CLAUDE.md y sigue el orden de lect
 Método y archivos base del **Claude Design Blueprint** (compartido para uso libre). Checklist y lista de señales de IA de **Power Design** y **SlopMonster** (ItsssssJack, MIT). Formato DESIGN.md de Google Labs. Texto simple inspirado en ASD-STE100.
 
 ---
-Hecho por [INEMA.CLUB](https://inema.club)
+Hecho por [ARCKHÉ AI](https://arckhe)

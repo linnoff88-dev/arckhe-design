@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>INEMA Design — kit de diseño del ecosistema INEMA</title>
-<meta name="description" content="Las reglas visuales de INEMA en un solo lugar: colores, fuentes, texto, cámara de video, revisión de 5 cuadros y lo que ya fue rechazado.">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/inema-design/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/inema-design/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/inema-design/guia/es/">
+<title>ARCKHÉ AI Design — kit de diseño del ecosistema ARCKHÉ AI</title>
+<meta name="description" content="Las reglas visuales de ARCKHÉ AI en un solo lugar: colores, fuentes, texto, cámara de video, revisión de 5 cuadros y lo que ya fue rechazado.">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-inema-design/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-inema-design/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-inema-design/guia/es/">
 <meta name="theme-color" content="#0c0c10">
-<meta property="og:title" content="INEMA Design — kit de diseño del ecosistema INEMA">
-<meta property="og:image" content="https://inematds.github.io/inema-design/guia/assets/og.jpg">
+<meta property="og:title" content="ARCKHÉ AI Design — kit de diseño del ecosistema ARCKHÉ AI">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-inema-design/guia/assets/og.jpg">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22%3E%F0%9F%8E%A8%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -18,12 +18,12 @@
 <style>
   :root{
     --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#FACC15; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
     --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#a16207; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -43,8 +43,8 @@
   nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb)}
   nav .brand .emoji{font-size:1.25rem}
   nav .sep{color:var(--mut);opacity:.45}
-  nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
-  nav .inema:hover{filter:brightness(1.15)}
+  nav .arckhe{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .arckhe:hover{filter:brightness(1.15)}
   nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
   nav .pro:hover{filter:brightness(1.15)}
   nav .clubpro{display:inline-flex;align-items:center;gap:6px}
@@ -54,7 +54,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(226,162,59,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:760px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -88,7 +88,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -104,7 +104,7 @@
   .phase .d span{color:var(--mut);font-size:.92rem}
   footer{padding:46px 0;text-align:center;color:var(--mut);font-size:.9rem}
   .pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3em .8em;font-size:.78rem;color:var(--mut);margin:0 4px}
-  .skip{position:absolute;left:-9999px;top:8px;background:var(--amb);color:#1a1206;padding:8px 14px;border-radius:8px;z-index:100}
+  .skip{position:absolute;left:-9999px;top:8px;background:var(--amb);color:#0a0a14;padding:8px 14px;border-radius:8px;z-index:100}
   .skip:focus{left:8px}
   img{height:auto}
 </style>
@@ -113,12 +113,10 @@
 <a class="skip" href="#resumo">Saltar al contenido</a>
 
 <nav><div class="wrap">
-  <a class="brand" href="#top"><span class="emoji">🎨</span> INEMA Design</a>
+  <a class="brand" href="#top"><span class="emoji">🎨</span> ARCKHÉ AI Design</a>
   <span class="sep">|</span>
   <span class="clubpro">
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <span class="sep">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="arckhe" href="https://arckhe" target="_blank" rel="noopener">ARCKHÉ AI</a>
   </span>
   <div class="links">
     <a class="sec" href="#oque">Qué es</a>
@@ -129,7 +127,7 @@
     <a class="sec" href="#roadmap">Roadmap</a>
     <span class="lang"><a href="../">PT</a><a href="../en/">EN</a><a class="on" href="./">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Cambiar tema" title="Cambiar tema">🌙</button>
-    <a class="btn" href="https://github.com/inematds/inema-design" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-inema-design" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -143,21 +141,21 @@
       <p class="lead">Una carpeta que el agente lee antes de crear cualquier pieza. Colores, fuentes, texto, cámara y todo lo que ya fue rechazado, con la fuente de cada regla.</p>
       <div class="cta">
         <a class="btn" href="#guia">Empezar la guía</a>
-        <a class="btn ghost" href="https://github.com/inematds/inema-design" target="_blank" rel="noopener">Ver en GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-inema-design" target="_blank" rel="noopener">Ver en GitHub</a>
       </div>
     </div>
-    <figure><img src="../assets/banner-es.jpg" width="1400" height="788" alt="Banner del kit INEMA Design: las reglas de la marca en un solo lugar"></figure>
+    <figure><img src="../assets/banner-es.jpg" width="1400" height="788" alt="Banner del kit ARCKHÉ AI Design: las reglas de la marca en un solo lugar"></figure>
   </div>
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
   <span class="chip">En resumen</span>
-  <p>INEMA Design es una carpeta de archivos de texto con las reglas visuales del ecosistema INEMA: colores, fuentes, forma de escribir, cámara de video y la lista de lo que Nei ya rechazó. Sirve a quien crea páginas, guías, cursos, banners, explicavideos, shorts y reels con agentes como Claude Code y Codex. El agente lee la carpeta antes de empezar y la pieza sale con el estándar de la marca, sin repetir errores antiguos. Para usarla, basta copiar la carpeta y pedirle al agente que lea primero su CLAUDE.md.</p>
+  <p>ARCKHÉ AI Design es una carpeta de archivos de texto con las reglas visuales del ecosistema ARCKHÉ AI: colores, fuentes, forma de escribir, cámara de video y la lista de lo que Nei ya rechazó. Sirve a quien crea páginas, guías, cursos, banners, explicavideos, shorts y reels con agentes como Claude Code y Codex. El agente lee la carpeta antes de empezar y la pieza sale con el estándar de la marca, sin repetir errores antiguos. Para usarla, basta copiar la carpeta y pedirle al agente que lea primero su CLAUDE.md.</p>
 </div></section>
 
 <section id="oque"><div class="wrap">
   <span class="chip">Qué es</span>
-  <h2>Un "design-os" adaptado a INEMA</h2>
+  <h2>Un "design-os" adaptado a ARCKHÉ AI</h2>
   <p class="sub">El método viene del Claude Design Blueprint: una carpeta de diseño que el agente lee antes de cada proyecto. Aquí se llenó con las reglas que ya estaban repartidas en skills, lecciones y memorias.</p>
   <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/banner-grade-es.jpg" width="1400" height="788" alt="Los seis bloques del kit: DESIGN.md, checklist de página, texto que no suena a IA, cámara con número, revisión de 5 cuadros y lo que ya fue rechazado" loading="lazy" style="width:100%;height:auto;display:block"></figure>
   <div class="grid g3">
@@ -191,7 +189,7 @@
   <h2>Muy poco</h2>
   <p class="sub">Los archivos son texto. Solo los dos scripts de revisión necesitan una herramienta instalada.</p>
   <div class="grid g3">
-    <div class="card"><h3>Un agente</h3><p>Claude Code, Codex u otro que lea los archivos de la carpeta.</p><pre><span class="k">git clone</span> https://github.com/inematds/inema-design</pre></div>
+    <div class="card"><h3>Un agente</h3><p>Claude Code, Codex u otro que lea los archivos de la carpeta.</p><pre><span class="k">git clone</span> https://github.com/linnoff88-dev/arckhe-inema-design</pre></div>
     <div class="card"><h3>Python 3</h3><p>Para <code>preship.py</code>. No hay que instalar nada más que Python.</p><pre><span class="k">python3</span> --version</pre></div>
     <div class="card"><h3>ffmpeg</h3><p>Para sacar los 5 cuadros de un video terminado.</p><pre><span class="k">ffmpeg</span> -version</pre></div>
   </div>
@@ -205,13 +203,13 @@
   <div class="step"><div class="b">1</div><div>
     <h3>Copia la carpeta</h3>
     <p>Deja la carpeta donde el agente pueda leerla, por ejemplo en <code>~/projetos/inema-design</code>.</p>
-<pre><span class="k">git clone</span> https://github.com/inematds/inema-design ~/projetos/inema-design</pre>
+<pre><span class="k">git clone</span> https://github.com/linnoff88-dev/arckhe-inema-design ~/projetos/inema-design</pre>
   </div></div>
 
   <div class="step"><div class="b">2</div><div>
     <h3>Pide al agente que lea primero</h3>
     <p>Antes de cualquier pieza visual, la primera instrucción es leer el kit. El agente dice en hasta seis líneas qué leyó y qué reglas valen.</p>
-<pre><span class="s">"Lee ~/projetos/inema-design/CLAUDE.md y sigue el orden de lectura. Después crea la guía del proyecto X."</span></pre>
+<pre><span class="s">"Lee ~/projetos/arckhe-inema-design/CLAUDE.md y sigue el orden de lectura. Después crea la guía del proyecto X."</span></pre>
   </div></div>
 
   <div class="step"><div class="b">3</div><div>
@@ -242,7 +240,7 @@
   <h2>Probado en piezas reales</h2>
   <p class="sub">Las dos revisiones se corrieron con material ya publicado.</p>
   <div class="ex">
-    <figure><img src="../assets/ex1.jpg" width="1400" height="498" alt="Hoja con los 5 cuadros de un reel: portada, dos cuadros con el mismo título y el cierre INEMA.CLUB" loading="lazy"><figcaption>Revisión de 5 cuadros en un reel comentado: el título de arriba es el mismo al 25% y al 50%, un punto menos en la nota de ritmo.</figcaption></figure>
+    <figure><img src="../assets/ex1.jpg" width="1400" height="498" alt="Hoja con los 5 cuadros de un reel: portada, dos cuadros con el mismo título y el cierre ARCKHÉ AI" loading="lazy"><figcaption>Revisión de 5 cuadros en un reel comentado: el título de arriba es el mismo al 25% y al 50%, un punto menos en la nota de ritmo.</figcaption></figure>
     <figure><pre style="margin:0;border:none;border-radius:0">PASS  18  html has a lang attribute
 PASS  18  exactly one h1
 FAIL  18  main landmark present
@@ -260,7 +258,7 @@ FAIL  16  every img has width and height
   <span class="chip">Decisiones</span>
   <h2>Lo que eligió el dueño</h2>
   <p class="sub">Revisión hecha una por una entre el 10 y el 12/10/2026. Las páginas y los videos ya publicados quedan como estaban; el valor anterior de cada ítem está en HISTORICO.md.</p>
-  <div class="tblw"><table class="tbl"><thead><tr><th>Tema</th><th>Decisión</th></tr></thead><tbody><tr><td>Color de marca</td><td>Amarillo <code>#FACC15</code> en páginas, cursos y video (antes ámbar <code>#E2A23B</code> en la guía)</td></tr><tr><td>Fondo oscuro</td><td>Negro <code>#0c0c10</code> en toda página nueva</td></tr><tr><td>Fondo claro</td><td>Amarillo solo como relleno: botón, resaltador y caja; la letra queda oscura y el enlace es <code>#854d0e</code></td></tr><tr><td>Títulos</td><td>Sora; el cuerpo en Inter</td></tr><tr><td>Emoji</td><td>Solo como ícono pequeño en la guía y en el curso v2; nada en los cursos v5 y v6</td></tr><tr><td>Íconos</td><td>Trazo fino de línea, estilo Lucide</td></tr><tr><td>Banner</td><td>Letras contenidas, escena cálida; azul solo en el estilo opus, cuando se pide</td></tr><tr><td>Miniatura</td><td>Puede usar tipografía condensada; el banner no</td></tr><tr><td>Reels y shorts</td><td>Cambio de imagen cada 1,5–3 s y voz de Nei por defecto</td></tr><tr><td>Zoom</td><td>Hasta 1,25× en imagen con texto; hasta 1,4× en foto en el reel</td></tr><tr><td>Presets de video</td><td>Los cinco siguen libres; las reglas que nacieron de rechazos valen para todos</td></tr></tbody></table></div>
+  <div class="tblw"><table class="tbl"><thead><tr><th>Tema</th><th>Decisión</th></tr></thead><tbody><tr><td>Color de marca</td><td>Amarillo <code>#6C67BD</code> en páginas, cursos y video (antes ámbar <code>#6C67BD</code> en la guía)</td></tr><tr><td>Fondo oscuro</td><td>Negro <code>#0c0c10</code> en toda página nueva</td></tr><tr><td>Fondo claro</td><td>Amarillo solo como relleno: botón, resaltador y caja; la letra queda oscura y el enlace es <code>#6C67BD</code></td></tr><tr><td>Títulos</td><td>Sora; el cuerpo en Inter</td></tr><tr><td>Emoji</td><td>Solo como ícono pequeño en la guía y en el curso v2; nada en los cursos v5 y v6</td></tr><tr><td>Íconos</td><td>Trazo fino de línea, estilo Lucide</td></tr><tr><td>Banner</td><td>Letras contenidas, escena cálida; azul solo en el estilo opus, cuando se pide</td></tr><tr><td>Miniatura</td><td>Puede usar tipografía condensada; el banner no</td></tr><tr><td>Reels y shorts</td><td>Cambio de imagen cada 1,5–3 s y voz de Nei por defecto</td></tr><tr><td>Zoom</td><td>Hasta 1,25× en imagen con texto; hasta 1,4× en foto en el reel</td></tr><tr><td>Presets de video</td><td>Los cinco siguen libres; las reglas que nacieron de rechazos valen para todos</td></tr></tbody></table></div>
 </div></section>
 
 <section id="roadmap"><div class="wrap">
@@ -276,9 +274,9 @@ FAIL  16  every img has width and height
 <footer>
   <div class="wrap">
     <div class="pill">Markdown</div><div class="pill">Python 3</div><div class="pill">ffmpeg</div>
-    <p style="margin-top:18px">INEMA Design · basado en Claude Design Blueprint, Power Design y SlopMonster (MIT) ·
-      <a href="https://github.com/inematds/inema-design">inematds/inema-design</a> ·
-      <a href="https://inema.club">INEMA.CLUB</a></p>
+    <p style="margin-top:18px">ARCKHÉ AI Design · basado en Claude Design Blueprint, Power Design y SlopMonster (MIT) ·
+      <a href="https://github.com/linnoff88-dev/arckhe-inema-design">linnoff88-dev/inema-design</a> ·
+      <a href="https://arckhe">ARCKHÉ AI</a></p>
   </div>
 </footer>
 

@@ -124,7 +124,7 @@ final mal entra sobre pergunta e CTA misturando". Regras para todo reel com avat
 3. **Explicação que se vê.** A parte que explica traz uma comparação do dia a dia que um gestor sem IA entende e uma tela
    que a mostra: imagem concreta ou diagrama com poucas peças grandes. Abstração sem exemplo não explica.
 4. **Imagem também.** O teste do leigo (§2b) vale para toda imagem, não só a capa; print não se repete nem contradiz o gancho.
-5. **Cada coisa na sua hora.** Quadro entra na palavra que mostra; no fecho, um elemento por vez: inema.club na fala →
+5. **Cada coisa na sua hora.** Quadro entra na palavra que mostra; no fecho, um elemento por vez: arckhe na fala →
    pergunta depois da última palavra → comentário.
 
 ## 2d. Banco de chamadas (D28, Nei, 18/11/2026)
@@ -148,7 +148,7 @@ Quando o vídeo é sobre uma ferramenta, app, modelo, kit ou produto (`formato: 
 3. **Sem ressalva de venda na fala.** É informação, não oferta: não encher de licença, custo de servidor ou "ainda não
    testado". Continua proibido afirmar o que é falso.
 4. O "você" (D20) entra no benefício ("organiza o SEU dia"), não numa cena.
-5. Fecho igual ao §4 (pergunta + inema.club grátis).
+5. Fecho igual ao §4 (pergunta + arckhe grátis).
 6. A regra "gancho = cena de perda, nunca conceito" (refazvideo, 13/11) vale para vídeo de ASSUNTO, não de produto.
 
 **Capa ≥ 3 s (Nei, 24/11/2026: "a capa tem que esperar no mínimo 3 segundos como manchete").** Em todo vídeo, a capa do
@@ -238,18 +238,18 @@ INEMACCBOT com outros sistemas completo, ou inemaccbot pronto com sistemas em um
 ## 4. CTA (fecho): engajamento natural, sem pedir palavra nem link
 
 Nei, 12/11/2026: "no CTA não deve pedir para a pessoa colocar palavra ou link; deve sempre criar engajamento natural e
-[dizer] que o kit está disponível free no inema.club, direto na internet."
+[dizer] que o kit está disponível free no arckhe, direto na internet."
 
 - **Proibido:** "comenta PALAVRA", "comenta X que eu te mando", "me pede o link", "link na bio", "te mando no direct",
   "está no fixado" como recompensa.
 - **Obrigatório:** uma pergunta de verdade ligada à dor/desejo, que a pessoa responde com a própria opinião ou experiência
-  ("E você, já foi enganado por uma IA que disse 'feito'?"), e o lugar: "o kit está grátis no inema.club, direto na internet"
-  (ou "tá tudo no inema ponto club" quando não há kit). "Grátis" só se for verdade.
+  ("E você, já foi enganado por uma IA que disse 'feito'?"), e o lugar: "o kit está grátis no arckhe, direto na internet"
+  (ou "tá tudo no arckhe ponto club" quando não há kit). "Grátis" só se for verdade.
 - **"Grátis" sempre diz O QUE é grátis, e nunca encosta num produto de terceiro (Nei, 07/12/2026, v3 msg 2581):** "não pode
-  falar grátis no inema.club assim pq parece q o chip é gratuito". Em notícia sobre produto (chip, robô, carro, app pago),
-  "Grátis no inema ponto club" logo depois do produto soa como se o produto fosse grátis. Escrever o sujeito: "a explicação
-  completa está no inema ponto club" / "o kit é grátis no inema ponto club"; sem kit, de preferência sem a palavra "grátis".
-  Quando há entregável nosso (relatório, kit, página), dizer o nome dele: "o relatório está de graça no inema.club" (Nei, 07/12).
+  falar grátis no arckhe assim pq parece q o chip é gratuito". Em notícia sobre produto (chip, robô, carro, app pago),
+  "Grátis no arckhe ponto club" logo depois do produto soa como se o produto fosse grátis. Escrever o sujeito: "a explicação
+  completa está no arckhe ponto club" / "o kit é grátis no arckhe ponto club"; sem kit, de preferência sem a palavra "grátis".
+  Quando há entregável nosso (relatório, kit, página), dizer o nome dele: "o relatório está de graça no arckhe" (Nei, 07/12).
 - **A pergunta é direta, de opinião ou de escolha pessoal, fácil de responder em uma linha (Nei, 07/12/2026):** "a pergunta
   tem ser direta: você compraria um robô para…, e que preço você pagaria pelo robô, e você acha que eles vão dominar o
   mercado, até que ano acha que ele vai chegar na sua empresa ou sua casa… é assim as perguntas engajando as pessoas".

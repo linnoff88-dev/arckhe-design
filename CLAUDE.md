@@ -1,6 +1,6 @@
 # inema-design — leia antes de qualquer peça visual
 
-Kit de design do ecossistema INEMA: páginas, guias, cursos, banners, thumbs, explicavideos, shorts e reels.
+Kit de design do ecossistema ARCKHÉ AI: páginas, guias, cursos, banners, thumbs, explicavideos, shorts e reels.
 Baseado no método "design-os" do Claude Design Blueprint (originais em `fonte/blueprint/`), adaptado ao que o Nei já aprovou e reprovou.
 
 ## Ordem de leitura
@@ -26,5 +26,5 @@ Baseado no método "design-os" do Claude Design Blueprint (originais em `fonte/b
 
 ## O que este kit NÃO é
 
-- Não substitui as skills (`projetos-landing-guia`, `formato-curso-v*`, `makeshorts`, `reel-edita-inema`, explicavideos v2). Elas continuam donas do código e dos modelos; o kit é a fonte das regras que elas devem ler.
+- Não substitui as skills (`projetos-landing-guia`, `formato-curso-v*`, `makeshorts`, `reel-edita-arckhe`, explicavideos v2). Elas continuam donas do código e dos modelos; o kit é a fonte das regras que elas devem ler.
 - Não autoriza API nem render pago. Regras de crédito e assinatura continuam nas instruções globais.
