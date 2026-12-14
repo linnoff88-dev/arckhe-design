@@ -1,4 +1,4 @@
-# inema-design — leia antes de qualquer peça visual
+# arckhe-design — leia antes de qualquer peça visual
 
 Kit de design do ecossistema ARCKHÉ AI: páginas, guias, cursos, banners, thumbs, explicavideos, shorts e reels.
 Baseado no método "design-os" do Claude Design Blueprint (originais em `fonte/blueprint/`), adaptado ao que o Nei já aprovou e reprovou.

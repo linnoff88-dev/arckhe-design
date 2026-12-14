@@ -13,7 +13,7 @@ Dois arquivos. **Sempre estes dois; nunca os dois juntos na mesma peça.** Use u
 - Não redesenhar, não trocar cores, não tirar a frase "APRENDA. PRATIQUE. EVOLUA.". Só reduzir proporcionalmente.
 - Fundo do logo é o azul-marinho escuro da própria imagem; não recortar sobre fundo claro.
 - Origem: Codex `image_gen` (assinatura), no estilo do banner oficial do site
-  (`https://linnoff88-dev.github.io/arckhe-inema-design/doc/arckhe-hero-aprenda-pratique-evolua.webp`): "ARCKHÉ AI." dourado + "CLUB" prata em 3D, frase embaixo
+  (`https://linnoff88-dev.github.io/arckhe-arckhe-design/doc/arckhe-hero-aprenda-pratique-evolua.webp`): "ARCKHÉ AI." dourado + "CLUB" prata em 3D, frase embaixo
   com "PRATIQUE." em dourado; o quadrado leva o emblema das 3 barras douradas no anel azul.
 
 ## Cópias

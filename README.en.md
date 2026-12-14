@@ -1,6 +1,6 @@
 # 🎨 ARCKHÉ AI Design
 
-[![ARCKHÉ AI Design](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-inema-design/guia/en/)
+[![ARCKHÉ AI Design](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-arckhe-design/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,12 +10,12 @@ ARCKHÉ AI Design is a folder of text files with the visual rules of the ARCKHÉ
 
 ## 📖 User guide
 
-Full guide (landing + step by step): **https://linnoff88-dev.github.io/arckhe-inema-design/guia/en/**
+Full guide (landing + step by step): **https://linnoff88-dev.github.io/arckhe-arckhe-design/guia/en/**
 
 ## Structure
 
 ```
-inema-design/
+arckhe-design/
   CLAUDE.md                 reading order and way of working
   DESIGN.md                 the brand: common core + one section per line (guide, course v2/v5/v6, banner, thumb, video)
   DECISOES.md               conflicts between sources and gaps — the owner chooses
